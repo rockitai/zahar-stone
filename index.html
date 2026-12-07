@@ -2,407 +2,48 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>הפנים הבאות של צחר סטון | ZAHAR STONE</title>
-<meta name="description" content="הצטלמו, שתפו ותייגו אותנו — ואולי תככבו בקמפיין הבא שלנו.">
-<meta property="og:title" content="הפנים הבאות של צחר סטון | ZAHAR STONE">
-<meta property="og:description" content="הצטלמו, שתפו ותייגו אותנו — ואולי תככבו בקמפיין הבא שלנו.">
-<meta name="theme-color" content="#202327">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>עולם האבן | צחר סטון</title>
+<meta name="description" content="עולם האבן הטבעית של צחר סטון. לתיאום פגישת היכרות.">
+<meta name="theme-color" content="#d9dbdd">
 <style>
-  :root{
-    --ink:#191b1e;
-    --inksoft:#41464a;
-    --dark:#202327;
-    --darker:#17191b;
-    --graphite:#2b2f33;
-    --silver:#edf0f2;
-    --silver-2:#ced2d4;
-    --steel:#84898d;
-    --line:rgba(29,34,38,.35);
-    --line-light:rgba(255,255,255,.12);
-    --wa:#25d366;
-    --wa-dark:#1da851;
-    --mirror: linear-gradient(128deg,#c9ced2 0%,#f4f6f7 18%,#d1d6da 32%,#eef1f3 48%,#b9bfc3 66%,#e9ecee 82%,#c3c8cc 100%);
-    --display:"Frank Ruhl Libre", "Noto Serif Hebrew", serif;
-    --body:"Heebo", Arial, "Noto Sans Hebrew", sans-serif;
-    color-scheme:dark;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:var(--body);
-    color:var(--silver);
-    background:
-      radial-gradient(70% 45% at 50% 0,#4a4e51,#202324 85%) fixed,
-      var(--dark);
-    background-color:var(--dark);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  /* subtle brushed-metal grain */
-  body::before{
-    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
-    background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,rgba(0,0,0,.06) 2px,transparent 4px);
-  }
-  a{color:inherit}
-  .wrap{position:relative;z-index:1;width:100%;max-width:1152px;margin-inline:auto;
-    padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-
-  /* ---------- header ---------- */
-  header{position:relative;z-index:2;padding:22px 0}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-  .brand{font-family:var(--body);font-weight:700;letter-spacing:.42em;font-size:15px;direction:ltr;text-decoration:none;
-    background:linear-gradient(180deg,#fff,#aeb4b8);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .ig-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;text-decoration:none;color:var(--silver-2);
-    padding:8px 14px;border:1px solid var(--line-light);border-radius:999px;transition:.25s}
-  .ig-link:hover{color:#fff;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.05)}
-  .ig-link svg{width:16px;height:16px}
-  .ltr{direction:ltr;unicode-bidi:isolate}
-
-  /* ---------- hero / mirror ---------- */
-  .hero{padding:24px 0 96px;overflow:hidden}
-  .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
-  h1 .l{display:block;white-space:nowrap}
-  .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:15px;letter-spacing:.06em;color:var(--silver-2);margin-bottom:22px}
-  .eyebrow::before{content:"";width:36px;height:1px;background:linear-gradient(90deg,transparent,var(--silver-2))}
-  h1{font-family:var(--display);font-weight:900;font-size:clamp(40px,5vw,66px);line-height:1.08;letter-spacing:-.01em;margin-bottom:26px;
-    background:linear-gradient(175deg,#ffffff 20%,#c9ced2 55%,#8e9499 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .lead{font-size:clamp(17px,1.6vw,20px);font-weight:300;color:#d9dde0;max-width:30ch;margin-bottom:30px}
-  .tagline{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:38px}
-  .tagline span{font-size:13px;font-weight:500;letter-spacing:.08em;padding:7px 14px;border-radius:999px;
-    border:1px solid var(--line-light);background:rgba(255,255,255,.04);color:var(--silver)}
-  .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--body);font-weight:500;font-size:16px;
-    text-decoration:none;border-radius:999px;padding:15px 28px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s}
-  .btn-silver{color:var(--ink);background:var(--mirror);background-size:200% 100%;
-    box-shadow:0 10px 30px -10px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(0,0,0,.15)}
-  .btn-silver:hover{transform:translateY(-2px);background-position:100% 0;box-shadow:0 16px 36px -12px rgba(0,0,0,.8),inset 0 1px 0 #fff}
-  .btn-ghost{color:var(--silver);border-color:var(--line-light)}
-  .btn-ghost:hover{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.05)}
-  .btn svg{width:18px;height:18px;flex:none}
-
-  /* the mirror */
-  .mirror-stage{position:relative;display:grid;place-items:center}
-  .mirror-frame{
-    position:relative;width:min(380px,100%);aspect-ratio:1/1;border-radius:20px;padding:14px;
-    background:linear-gradient(93deg,#101215,#464a4d 7%,#1b1e21 19%,#3a3e42 40%,#15171a 62%,#464a4d 86%,#101215);
-    box-shadow:0 50px 90px -30px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.08),inset 0 1px 0 rgba(255,255,255,.18);
-  }
-  .mirror-glass{
-    position:relative;width:100%;height:100%;border-radius:10px;overflow:hidden;
-    background:
-      radial-gradient(70% 26% at 17% 5%,rgba(255,255,255,.74),transparent 75%),
-      linear-gradient(160deg,#e9eced 0%,#c7cdd1 30%,#9aa1a6 62%,#6c7378 100%);
-    box-shadow:inset 0 0 0 1px rgba(0,0,0,.35),inset 0 20px 60px rgba(255,255,255,.35),inset 0 -40px 80px rgba(0,0,0,.25);
-    display:grid;place-items:center;
-  }
-  .mirror-glass::after{ /* moving sheen */
-    content:"";position:absolute;inset:-20%;
-    background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.55) 47%,rgba(255,255,255,.08) 53%,transparent 60%);
-    transform:translateX(70%);animation:sheen 6.5s ease-in-out infinite;
-  }
-  @keyframes sheen{0%,35%{transform:translateX(70%)}70%,100%{transform:translateX(-70%)}}
-  .silhouette{position:relative;width:52%;opacity:.22;margin-top:18%}
-  .mirror-q{position:absolute;inset:7% 9% auto auto;text-align:center;font-family:var(--display);font-weight:900;font-size:clamp(64px,9vw,110px);
-    color:rgba(25,27,30,.16);line-height:1}
-  .mirror-handle{
-    position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);
-    font-size:13px;letter-spacing:.06em;color:var(--ink);background:var(--mirror);padding:9px 18px;border-radius:999px;
-    box-shadow:0 12px 28px -10px rgba(0,0,0,.8),inset 0 1px 0 #fff;text-decoration:none;font-weight:500;white-space:nowrap
-  }
-  .glow{position:absolute;width:120%;aspect-ratio:1;border-radius:50%;z-index:-1;
-    background:radial-gradient(circle,rgba(237,240,242,.12),transparent 60%)}
-
-  /* ---------- section heads ---------- */
-  section{position:relative}
-  .sec-head{text-align:center;margin-bottom:56px}
-  .kicker{display:block;font-size:12px;letter-spacing:.32em;color:var(--steel);margin-bottom:14px;direction:ltr}
-  h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,4.4vw,52px);line-height:1.1;color:#fff}
-  .divider{width:120px;height:1px;margin:22px auto 0;background:linear-gradient(90deg,transparent,var(--silver-2),transparent);position:relative}
-  .divider::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;transform:translate(-50%,-50%) rotate(45deg);background:var(--silver-2)}
-
-  /* ---------- steps ---------- */
-  .steps{padding:96px 0;border-top:1px solid var(--line-light);background:linear-gradient(180deg,rgba(0,0,0,.18),transparent 60%)}
-  .step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
-  .step{position:relative;padding:36px 30px 34px;border-radius:22px;overflow:hidden;
-    background:linear-gradient(180deg,#2e3236,#1c1f22);border:1px solid rgba(255,255,255,.08);
-    box-shadow:0 30px 60px -30px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.07);
-    transition:transform .3s,border-color .3s}
-  .step:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.2)}
-  .step-num{font-family:var(--display);font-weight:900;font-size:76px;line-height:1;display:block;margin-bottom:22px;direction:ltr;text-align:right;
-    background:linear-gradient(180deg,#f4f6f7,#7c8287);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .step h3{font-family:var(--display);font-weight:700;font-size:26px;color:#fff;margin-bottom:8px}
-  .step p{color:#b9bfc3;font-size:16px;font-weight:300}
-  .step-icon{position:absolute;top:30px;inset-inline-end:28px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
-    border:1px solid rgba(255,255,255,.14);color:var(--silver-2)}
-  .step-icon svg{width:20px;height:20px}
-  .step-grid .step:not(:last-child)::after{content:"";position:absolute}
-
-  /* ---------- register ---------- */
-  .register{padding:40px 0 110px}
-  .panel{
-    position:relative;border-radius:32px;padding:clamp(28px,5vw,64px);color:var(--ink);overflow:hidden;
-    background:
-      radial-gradient(70% 40% at 15% 0,rgba(255,255,255,.75),transparent 70%),
-      linear-gradient(160deg,#f1f3f4,#d6dadd 55%,#c3c8cc);
-    box-shadow:0 60px 100px -40px rgba(0,0,0,.9),inset 0 1px 0 #fff,0 0 0 1px rgba(255,255,255,.2);
-  }
-  .panel-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:start}
-  .panel h2{color:var(--ink);text-align:start}
-  .panel .kicker{color:var(--inksoft)}
-  .panel-intro p{font-size:18px;color:var(--inksoft);margin-top:18px;max-width:34ch}
-  .panel-intro .note{display:flex;gap:10px;align-items:center;margin-top:28px;font-size:14px;color:var(--inksoft)}
-  .panel-intro .note svg{width:20px;height:20px;color:var(--wa-dark);flex:none}
-
-  form{display:flex;flex-direction:column;gap:12px}
-  .check{display:grid;grid-template-columns:24px 1fr;gap:14px;align-items:start;padding:14px 16px;border-radius:14px;cursor:pointer;
-    background:rgba(255,255,255,.45);border:1px solid rgba(29,34,38,.12);transition:background .2s,border-color .2s;font-size:15px;line-height:1.55}
-  .check:hover{background:rgba(255,255,255,.75)}
-  .check input{position:absolute;opacity:0;pointer-events:none}
-  .box{width:24px;height:24px;border-radius:7px;border:1.5px solid var(--inksoft);display:grid;place-items:center;background:#fff;transition:.2s;margin-top:1px}
-  .box svg{width:14px;height:14px;color:#fff;opacity:0;transform:scale(.6);transition:.2s}
-  .check input:checked + .box{background:var(--ink);border-color:var(--ink)}
-  .check input:checked + .box svg{opacity:1;transform:none}
-  .check input:focus-visible + .box{outline:3px solid var(--inksoft);outline-offset:2px}
-  .check:has(input:checked){border-color:rgba(29,34,38,.35);background:rgba(255,255,255,.7)}
-  .check a{font-weight:700;text-underline-offset:3px}
-  .optional{color:var(--steel);font-size:13px}
-
-  .wa-btn{margin-top:14px;width:100%;font-size:18px;font-weight:700;padding:19px 28px;color:#fff;border-radius:16px;
-    background:linear-gradient(180deg,#313438,#1b1d1f);box-shadow:0 18px 36px -16px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.12)}
-  .wa-btn svg{width:24px;height:24px;color:var(--wa)}
-  .wa-btn:hover{transform:translateY(-2px)}
-  .wa-btn[aria-disabled="true"]{opacity:.45;cursor:not-allowed;transform:none}
-  .form-hint{font-size:13px;color:var(--inksoft);text-align:center;min-height:1.4em}
-
-  /* ---------- footer ---------- */
-  footer{border-top:1px solid var(--line-light);padding:64px 0 40px;text-align:center;background:rgba(0,0,0,.2)}
-  .f-brand{font-weight:700;letter-spacing:.5em;font-size:clamp(22px,3vw,30px);direction:ltr;margin-bottom:10px;
-    background:linear-gradient(180deg,#fff,#9ba1a5);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .f-soon{font-family:var(--display);font-size:22px;color:var(--silver);margin-bottom:22px}
-  .f-info{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;color:#b9bfc3;font-size:15px;margin-bottom:34px}
-  .f-info a{text-decoration:none}
-  .f-info a:hover{color:#fff}
-  .f-info .sep{opacity:.35}
-  .f-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:13px;color:var(--steel);
-    padding-top:26px;border-top:1px solid var(--line-light)}
-  .f-links a{text-decoration:none}
-  .f-links a:hover{color:var(--silver);text-decoration:underline}
-
-  /* floating whatsapp */
-  .float-wa{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:calc(20px + env(safe-area-inset-left,0px));z-index:10;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
-    background:var(--wa);color:#fff;box-shadow:0 14px 30px -8px rgba(0,0,0,.6);transition:transform .2s}
-  .float-wa:hover{transform:scale(1.07)}
-  .float-wa svg{width:28px;height:28px}
-
-  /* load-in for the hero only; everything else is visible at rest */
-  .hero .reveal{animation:rise .9s ease both}
-  .hero .reveal + .reveal{animation-delay:.15s}
-  @keyframes rise{from{opacity:0;transform:translateY(20px)}}
-
-  :focus-visible{outline:2px solid var(--silver);outline-offset:3px}
-
-  @media (max-width:900px){
-    .hero-grid{grid-template-columns:1fr;gap:64px;text-align:center}
-    .eyebrow{justify-content:center}
-    .lead{margin-inline:auto}
-    .tagline,.actions{justify-content:center}
-    .mirror-frame{width:min(280px,74vw)}
-    h1 .l{display:inline;white-space:normal}
-    .hero{padding:8px 0 80px}
-    .steps{padding:72px 0}
-    .sec-head{margin-bottom:40px}
-    .step{padding:28px 24px}
-    .step-grid{grid-template-columns:1fr}
-    .panel-grid{grid-template-columns:1fr}
-  }
-  @media (max-width:520px){
-    .btn{width:100%}
-    .ig-link .txt{display:none}
-    .step-num{font-size:60px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-    .reveal{opacity:1;transform:none}
-  }
+*{box-sizing:border-box}body{margin:0;color:#212426;font-family:Arial,"Noto Sans Hebrew",sans-serif;background:#d9dbdd}
+.page{position:relative;isolation:isolate;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(27px,5.5vh,58px) 20px 18px;background:linear-gradient(115deg,#adb2b5,#c7cace 23%,#eff0f0 53%,#d4d7d9 79%,#bcc0c3)}
+.page::before{position:absolute;z-index:-1;inset:0;content:"";pointer-events:none;opacity:.23;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='110'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.027 .77' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23656565' filter='url(%23n)' d='M0 0h190v110H0z'/%3E%3C/svg%3E")}
+.logo{display:block;width:clamp(150px,18vw,208px);height:auto}.content{width:min(100%,760px);margin:auto 0;padding:clamp(28px,6vh,74px) 0 26px}
+.intro{margin:0;font-size:clamp(1.2rem,3vw,2rem);line-height:1.55;font-weight:500;text-wrap:balance}.intro span{display:block;margin-top:.28em}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:clamp(19px,4vh,35px) auto 0}.actions a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 21px;border:1px solid #212426;border-radius:4px;font-size:1rem;font-weight:700;text-decoration:none}.call{background:#212426;color:#fff}.call:hover{background:#42484b}.wa{color:#212426;background:#ffffff38}.wa:hover{background:#ffffffa0}svg{width:22px;height:22px;flex:none}a:focus-visible{outline:3px solid #005d49;outline-offset:3px}
+.soon{width:100%;margin:0;font-size:clamp(2rem,9.5vw,7.35rem);line-height:1;font-weight:850;letter-spacing:.065em;white-space:nowrap;color:#25292b}.links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 16px;margin-top:19px;font-size:.875rem}.links a{color:#40464a;text-underline-offset:3px}
+@media(max-width:510px){.page{padding-top:32px}.content{padding-top:38px}.intro{line-height:1.48}.actions{max-width:280px;gap:8px}.actions a{width:100%;min-height:47px}.soon{letter-spacing:.026em}.links{margin-top:14px}}
+.content{width:min(100%,900px);padding:clamp(30px,5.8vh,63px) 0 clamp(32px,6vh,66px)}
+.headline{margin:14px auto 0;max-width:14em;font-size:clamp(2.35rem,5.7vw,5.25rem);line-height:1.04;letter-spacing:-.048em;font-weight:850;text-wrap:balance}
+.intro{margin-inline:auto;max-width:52ch;font-size:clamp(1rem,1.9vw,1.35rem);line-height:1.55}.intro span{margin-top:0}
+.soon{font-size:clamp(2rem,8vw,6.5rem);letter-spacing:.09em}.links{margin-top:17px}
+@media(max-width:510px){.page{padding:27px 19px max(16px,env(safe-area-inset-bottom))}.content{padding:32px 0 36px}.headline{font-size:clamp(2.08rem,9vw,2.75rem);line-height:1.07;margin-top:13px}.headline span{display:block}.actions{margin-top:19px}.soon{font-size:clamp(1.75rem,8.1vw,2.4rem);letter-spacing:.09em}.links{margin-top:13px;font-size:.8rem}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@900&amp;display=swap">
+<style>
+.page{justify-content:flex-start;padding-block:clamp(35px,9svh,95px) clamp(24px,5svh,52px)}
+.content{margin:0;padding:clamp(32px,6svh,58px) 0 clamp(36px,6svh,58px)}
+.headline{font-family:Heebo,"Noto Sans Hebrew",Arial,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:1.08}
+@media(max-width:510px){.page{padding-block:clamp(28px,8svh,66px) max(22px,env(safe-area-inset-bottom))}.content{padding:35px 0 34px}.headline{font-size:clamp(1.9rem,8.5vw,2.65rem);margin-top:15px}.actions{margin-top:21px}}
 </style>
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
-  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.32-1.96 1.36-.5.05-.98.23-3.3-.69-2.8-1.1-4.56-3.97-4.7-4.15-.13-.18-1.12-1.49-1.12-2.85s.71-2.02.97-2.3c.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.24.57.8 1.96.87 2.1.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
-  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v8h14v-8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-form" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z M14 3v5h5 M9 13h7 M9 17h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></symbol>
-</svg>
-
-<header>
-  <div class="wrap">
-    <a class="brand" href="#top">ZAHAR STONE</a>
-    <a class="ig-link" href="https://www.instagram.com/zahar_stone/" target="_blank" rel="noopener">
-      <svg><use href="#i-ig"/></svg><span class="txt ltr">@zahar_stone</span>
-    </a>
-  </div>
-</header>
-
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="reveal">
-        <p class="eyebrow">תסתכלו טוב במראה.</p>
-        <h1><span class="l">אולי אתם הפנים הבאות</span> <span class="l">של צחר סטון?</span></h1>
-        <p class="lead">הצטלמו, שתפו ותייגו אותנו — ואולי תככבו בקמפיין הבא שלנו.</p>
-        <div class="tagline" aria-label="מצטלמים. משתפים. מתייגים.">
-          <span>מצטלמים.</span><span>משתפים.</span><span>מתייגים.</span>
-        </div>
-        <div class="actions">
-          <a class="btn btn-silver" href="#register">אני רוצה להשתתף</a>
-          <a class="btn btn-ghost" href="https://www.instagram.com/zahar_stone/" target="_blank" rel="noopener">
-            <svg><use href="#i-ig"/></svg><span class="ltr">@zahar_stone</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="mirror-stage reveal" aria-hidden="true">
-        <div class="glow"></div>
-        <div class="mirror-frame">
-          <div class="mirror-glass">
-            <svg class="silhouette" viewBox="0 0 200 240"><circle cx="100" cy="78" r="46" fill="#191b1e"/><path d="M18 240c0-56 37-92 82-92s82 36 82 92z" fill="#191b1e"/></svg>
-            <div class="mirror-q">?</div>
-          </div>
-          <a class="mirror-handle ltr" href="https://www.instagram.com/zahar_stone/" target="_blank" rel="noopener" tabindex="-1">@zahar_stone</a>
-        </div>
-      </div>
+<div class="page">
+  <header><img class="logo" width="240" height="49" alt="צחר סטון" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAAAxAgMAAACZj8wQAAAADFBMVEUgISIgISIgISIgISJe6dGaAAAABHRSTlMAVar/oA4xLwAAA8ZJREFUeNrV1r2LXFUYx/HPuZmZJLuQbJFAjEgWsVgETScWgdzOQouFvDUptrAwsXAKa72FWKXYytfCFFF0NoRBLIxF9hb5AxZBEFFZMGpgVxgkuuu+zGNxZ+7MJiZZtvMUM79zh+85v/PcZ57zpMsvzE18ciH7/Lx04+X32lzOsflxCZzDZhfNWQOZztrs0pwNcc/JsD8Kb0T0cykiImIjh8HsGg7HUO6L2MbJ6It1J8NkFCIi7gzhuDMGxzwnYiiziMg5HZFV7raqL08YjuPGxqWRfE2/ZB5k9dNkpSvL2VxYWCAVY3Arr+X+XJvpalLZ3h+Fm9JiFCmW0YpYHrMdS7XtWDIZsT5uG14SbbOV3ph2ZNz3MyM5bY3WfbbhR1MD9YsDEAsLCyUasLlQ4oB+OTzUyDayuFfZZnG7DsYbEdtORCxLb0dsczpi2dvR37lzjGSZ6ocfkKAnrpBY5pj8fttR+YNuDdscwFgDd2mlXOyElbXqqV9Pn+GkT2KD9K4H4P8e5Q6Zi4LXWH8o3HsojKtMsbqrnR8Yd6v19wZvgPbe4CiwUe4N1sXv9gj/SMz9Fzy1C3iN5OE7P3qJfkkxgvP6s7Eb322mR/BUVU22op6Xjzn0MXUNG8CUByo4Hnfo1hAOx6Bp1eDtFY+Gg1TUcBOO6SlTjpQ/HD4REX3MDeEym8ecnmXXcNz6Y4M2ldXRu5R7slBYdXxW85rVx4c8q6PXurVwR7+0Jt3obOSu7h5eI51ljX4pnRvk/i7hfhtcwUXw2y6SLkMv8H6JXwv81sXGxQcrS+++utJL8c+BdOY6mp9aeb0q1Jfy+n4GR/O4ns5aKSvZHFwrK2LdnkfG/xWeSfMm+KazJN3KtUzwbGfeQRPgVVnODKlzjctfMIGJznJWbtHqadA9VZr4/qok0dCr+4EjDuacI+UHOfxllT5NXZh5qlpriefM2m+SGRwuq53fcqLgFlk5yZupNIFDgzNfGOsOupVoYHBT284vDnudrQfOnI2y6dSonOH7Qd4XL5JWh/UtleNws73zelu8x77I+WyQ909Pky0WHD3D5HYFb8dShsh3voHzF+mfxx+DHz5s01ic4tmP+PtCFbB959sw06sD1mUUsEPZD1WheH5fYfLcsuy7Lm9aGgasAa/Um94eigb0BxH7AUc6f7Fye8dfM4Nva/jmsBHbGl9rHYfSO/gaqbcD/qvQqFb8uTM/aBg781UHMIz+pK/wJ61OV+rMS52rGfSnbVX35t9H5oRNVrE56AC6ojTjJ1HepdcvRNUj/QtoSJjYLg1i+QAAAABJRU5ErkJggg=="></header>
+  <main class="content">
+    <p class="intro">בעולם של אינספור אפשרויות, לפעמים אנחנו בוחרים לחזור להתחלה.<span>לטבע, לרוגע ולשקט שעוטף אותנו.</span></p>
+        <h1 class="headline"><span>לכל אבן טבעית</span> <span>טביעת אצבע משלה.</span></h1>
+<div class="actions">
+      <a class="call" href="tel:+97248838008">לתיאום פגישת היכרות</a>
+      <a class="wa" href="https://wa.me/972542210322" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M20.8 11.8a8.8 8.8 0 0 1-13 7.7L3.2 21l1.4-4.5A8.8 8.8 0 1 1 20.8 11.8Z" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"/><path d="M8 7.7c.3-.3.9-.4 1.1.1l1 2.1c.2.4-.4.8-.7 1.2.8 1.4 1.8 2.3 3.3 3 .4-.4.8-1.1 1.2-.9l2.2 1c.5.3.4.8.2 1.2-.4.8-1.4 1.1-2.3.9-2.9-.6-5.8-3.1-6.7-6-.3-.8.1-1.9.7-2.6Z" fill="currentColor"/></svg>וואטסאפ</a>
     </div>
-  </section>
-
-  <!-- STEPS -->
-  <section class="steps" id="how">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">HOW IT WORKS</span>
-        <h2>אז איך משתתפים?</h2>
-        <div class="divider"></div>
-      </div>
-      <div class="step-grid">
-        <article class="step reveal">
-          <span class="step-icon"><svg><use href="#i-cam"/></svg></span>
-          <span class="step-num">01</span>
-          <h3>מצטלמים.</h3>
-          <p>מול המראה שלנו במתחם Redesign.</p>
-        </article>
-        <article class="step reveal">
-          <span class="step-icon"><svg><use href="#i-share"/></svg></span>
-          <span class="step-num">02</span>
-          <h3>משתפים ומתייגים.</h3>
-          <p>מעלים לאינסטגרם ומתייגים אותנו.</p>
-        </article>
-        <article class="step reveal">
-          <span class="step-icon"><svg><use href="#i-form"/></svg></span>
-          <span class="step-num">03</span>
-          <h3>נרשמים.</h3>
-          <p>מעלים את התמונה ומשאירים פרטים.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- REGISTER -->
-  <section class="register" id="register">
-    <div class="wrap">
-      <div class="panel reveal">
-        <div class="panel-grid">
-          <div class="panel-intro">
-            <span class="kicker">JOIN THE CAMPAIGN</span>
-            <h2>מוכנים להיות הפנים הבאות שלנו?</h2>
-            <p>אשרו את תנאי ההשתתפות, עברו לוואטסאפ ושלחו לנו את הפרטים שלכם ואת התמונה שצילמתם.</p>
-            <div class="note"><svg><use href="#i-wa"/></svg><span>להרשמה דרך WhatsApp</span></div>
-          </div>
-
-          <form id="joinForm" novalidate>
-            <label class="check">
-              <input type="checkbox" required><span class="box"><svg><use href="#i-check"/></svg></span>
-              <span>אני מאשר/ת איסוף ושמירת הפרטים והתמונה לצורך השתתפות בפעילות, בדיקת המועמדות ויצירת קשר בנוגע אליה.</span>
-            </label>
-            <label class="check">
-              <input type="checkbox" required><span class="box"><svg><use href="#i-check"/></svg></span>
-              <span>אני מאשר/ת לצחר סטון שימוש בתמונה בהתאם לתנאי הפעילות, לצורך בחינת המועמדות ופרסומים הקשורים לפעילות.</span>
-            </label>
-            <label class="check">
-              <input type="checkbox" required><span class="box"><svg><use href="#i-check"/></svg></span>
-              <span>קראתי ואני מסכים/ה ל<a href="/terms">תקנון הפעילות</a> ול<a href="/privacy">מדיניות הפרטיות</a>.</span>
-            </label>
-            <label class="check">
-              <input type="checkbox" required><span class="box"><svg><use href="#i-check"/></svg></span>
-              <span>הנני בגיר/ה (18 ומעלה); אם הנני קטין/ה, מצורף אישור הורה/אפוטרופוס מאומת בעת שליחת ההודעה בוואטסאפ.</span>
-            </label>
-            <label class="check">
-              <input type="checkbox" id="optin"><span class="box"><svg><use href="#i-check"/></svg></span>
-              <span>אני מעוניין/ת לקבל הזדמנות לפתיחה הגדולה ועדכונים מצחר סטון. <span class="optional">(לא חובה)</span></span>
-            </label>
-
-            <a class="btn wa-btn" id="waBtn" href="https://wa.me/972542210322" target="_blank" rel="noopener" aria-disabled="true">
-              <svg><use href="#i-wa"/></svg>להרשמה דרך WhatsApp
-            </a>
-            <p class="form-hint" id="hint" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="f-brand">ZAHAR STONE</div>
-    <p class="f-soon">בקרוב הפתיחה הגדולה.</p>
-    <div class="f-info">
-      <span>מתחם Redesign | קרית אתא, קריית אתא, ישראל</span>
-      <span class="sep">|</span>
-      <a href="tel:048838008" class="ltr">04-883-8008</a>
-      <span class="sep">|</span>
-      <a href="https://www.instagram.com/zahar_stone/" target="_blank" rel="noopener" class="ltr">@zahar_stone</a>
-    </div>
-    <nav class="f-links" aria-label="קישורים משפטיים">
-      <a href="/terms">תקנון הפעילות</a>
-      <a href="/privacy">מדיניות הפרטיות</a>
-      <a href="/accessibility">הצהרת נגישות</a>
-      <a href="/terms">תנאי שימוש</a>
-    </nav>
-  </div>
-</footer>
-
-<a class="float-wa" href="https://wa.me/972542210322" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
-
-<script>
-  // Enable WhatsApp CTA only after required consents
-  const form = document.getElementById('joinForm');
-  const btn = document.getElementById('waBtn');
-  const hint = document.getElementById('hint');
-  const required = [...form.querySelectorAll('input[required]')];
-  const sync = () => {
-    const ok = required.every(i => i.checked);
-    btn.setAttribute('aria-disabled', String(!ok));
-    if (ok) hint.textContent = '';
-  };
-  form.addEventListener('change', sync);
-  btn.addEventListener('click', e => {
-    if (btn.getAttribute('aria-disabled') === 'true') {
-      e.preventDefault();
-      hint.textContent = 'יש לאשר את תנאי ההשתתפות';
-      const first = required.find(i => !i.checked);
-      first && first.closest('.check').scrollIntoView({behavior:'smooth', block:'center'});
-    }
-  });
-  sync();
-
-</script>
+  </main>
+  <footer>
+    <p class="soon" lang="en" dir="ltr">COMING SOON</p>
+    <nav class="links" aria-label="מידע על האתר"><a href="./privacy.html">מדיניות פרטיות</a><a href="./accessibility.html">הצהרת נגישות</a><a href="./terms.html">תנאי שימוש</a></nav>
+  </footer>
+</div>
 </body>
 </html>

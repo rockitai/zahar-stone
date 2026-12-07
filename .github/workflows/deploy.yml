@@ -1,0 +1,33 @@
+# Deploys every push to main to Vercel production.
+# Uses a project-scoped Vercel token, so any collaborator's commits go live
+# without needing a seat on the Vercel team.
+name: Deploy to Vercel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: vercel-production
+  cancel-in-progress: false
+
+env:
+  VERCEL_ORG_ID: team_CuI0VTrOiJRMuPnc5Dlnb2SA
+  VERCEL_PROJECT_ID: prj_6WBBVLQ7SiHsqWN1hbsNWOt5G5dz
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Deploy
+        run: |
+          npm install --global vercel@latest
+          vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
+          vercel deploy --prod --yes --token="$VERCEL_TOKEN"
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}

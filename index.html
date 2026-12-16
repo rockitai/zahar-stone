@@ -118,6 +118,7 @@ a[href^="tel:"]{font-family:var(--display);font-weight:600;font-variant-numeric:
 .foot-tel a:first-child{font-size:1.625rem;line-height:1.45;letter-spacing:.018em;text-align:right}
 .credits{font-size:.9rem;color:#e0e1d6;border-top:1px solid #ffffff47;padding-block:25px}
 .credits span{margin-left:auto}
+.rockit-credit{margin:0;padding:0 0 22px;text-align:center;font-size:.85rem;color:#e0e1d6;direction:ltr}.rockit-credit a{color:inherit;text-decoration:underline}
 footer a:hover,footer button:hover{text-decoration:underline}
 dialog{border:none;background:var(--paper);max-height:90svh;width:min(91vw,1020px);max-width:unset;overflow:auto;color:var(--ink);padding:0;overscroll-behavior:contain}
 dialog::backdrop{background:#151b13a8;backdrop-filter:blur(4px)}
@@ -326,7 +327,8 @@ summary{font-size:1.055rem;padding-block:20px}
    <div><b>אולם תצוגה חדש בקרוב</b><a href="#showroom">מתחם <bdi>Redesign</bdi>, קריית אתא</a></div>
    <div class="foot-tel"><a href="tel:+97248838008" dir="ltr">04-883-8008</a><a href="https://wa.me/972542210322" target="_blank" rel="noopener">דברו איתנו בוואטסאפ</a></div>
   </div>
-  <div class="credits"><span>© צחר סטון 2026</span><a href="./privacy">פרטיות</a><a href="./accessibility">נגישות</a><a href="./terms">תקנון</a><button data-info="images">מקורות התמונות</button></div>
+  <div class="credits"><span>© צחר סטון 2026</span><a href="./privacy">פרטיות</a><a href="./accessibility">הצהרת נגישות</a><a href="./terms">תקנון</a><button data-info="images">מקורות התמונות</button></div>
+  <p class="rockit-credit">Built by <a href="https://rock-it.co.il" target="_blank" rel="noopener">RockIT</a></p>
  </div>
 </footer>
 <dialog id="modal" aria-labelledby="modal-title"><div class="frame"><button class="dismiss round" aria-label="סגירה"><svg class="icon"><use href="#close"/></svg></button><div id="detail"></div></div></dialog>
@@ -385,7 +387,7 @@ addEventListener('scroll',onScroll,{passive:true});
 addEventListener('resize',()=>{if(innerWidth>900)openMenu(false);onScroll()});
 onScroll();
 gallery.innerHTML=stones.map((s,i)=>`
-<button class="item" data-index="${i}" aria-haspopup="dialog" aria-label="מידע על ${s.name}">
+<button class="item" data-index="${i}" aria-haspopup="dialog">
  <div class="pair">
  <img src="${slabs[s.key+'-slab']}" loading="lazy" width="609" height="608" alt="${s.look}">
  <img src="${slabs[s.key+'-use']}" loading="lazy" width="609" height="608" alt="הדמיית ${s.name} במטבח">
@@ -705,5 +707,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 */
 </script>
+<script src="/js/a11y-widget.js" defer data-statement="/accessibility" data-side="right"></script>
 </body>
 </html>
